@@ -1,0 +1,9 @@
+pandas
+numpy
+librosa
+matplotlib
+pesq
+tensorflow
+tensorflow-io
+pydot
+

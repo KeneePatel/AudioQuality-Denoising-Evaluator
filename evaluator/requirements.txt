@@ -1,0 +1,9 @@
+numpy
+scipy
+librosa
+pesq
+pystoi
+soundfile
+matplotlib
+seaborn
+tqdm
